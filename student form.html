@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <!-- University Logo -->
+    <div class="logo">
+      <img src="uu logo.png" alt="University Logo">
+    </div>
+
+    <!-- Description Box -->
+    <div class="description">
+      <p>
+        Welcome to the Student Registration Form of Uttara University.  
+        Please fill in all required fields carefully. This information will be stored in the university database and used for official academic purposes.  
+        Ensure your contact details are correct for smooth communication.
+      </p>
+    </div>
+
+    <h2>Student Registration Form</h2>
+
+    <!-- Registration Form -->
+    <form>
+      <div>
+        <label for="studentId">Student ID</label>
+        <input type="text" id="studentId" placeholder="Enter Student ID" required>
+      </div>
+      <div>
+        <label for="studentName">Student Name</label>
+        <input type="text" id="studentName" placeholder="Enter Full Name" required>
+      </div>
+      <div>
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" required>
+      </div>
+      <div>
+        <label for="gender">Gender</label>
+        <select id="gender" required>
+          <option value="">Select Gender</option>
+          <option>Male</option>
+          <option>Female</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div>
+        <label for="mobile">Mobile Number</label>
+        <input type="tel" id="mobile" placeholder="017XXXXXXXX" pattern="[0-9]{11}" required>
+      </div>
+      <div>
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="example@email.com" required>
+      </div>
+      <div>
+        <label for="department">Department</label>
+        <input type="text" id="department" placeholder="Enter Department" required>
+      </div>
+      <div>
+        <label for="batch">Batch</label>
+        <input type="text" id="batch" placeholder="e.g. 2025" required>
+      </div>
+      <div>
+        <label for="section">Section</label>
+        <select id="section" required>
+          <option value="">Select Section</option>
+          <option>A</option>
+          <option>B</option>
+          <option>C</option>
+          <option>D</option>
+        </select>
+      </div>
+      <div class="full-width">
+        <label for="address">Current Address</label>
+        <textarea id="address" rows="3" placeholder="Enter Current Address" required></textarea>
+      </div>
+      <div class="full-width">
+        <label for="emergency">Emergency Contact Number</label>
+        <input type="tel" id="emergency" placeholder="Enter Emergency Contact Number" pattern="[0-9]{11}" required>
+      </div>
+
+      <div class="submit-btn">
+        <button type="submit">Submit</button>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>
